@@ -19,10 +19,10 @@
 
 ## Section 04: Multi-Page Websites
 
-- [ ] Webpages 101
-- [ ] HTML Boilerplate
-- [ ] Class exercises
-- [ ] **Portfolio website** project
+- [x] Webpages 101
+- [x] HTML Boilerplate
+- [x] Class exercises
+- [x] **Portfolio website** project
 - [ ] ***CAPSTONE PROJECT - ONLINE RESUME***
 
 ## Section 05: Introduction to CSS

@@ -13,9 +13,9 @@
 
 ## Section 03: Intermediate HTML
 
-- [ ] HTML elements
-- [ ] Class exercises
-- [ ] **Birthday Invite** project
+- [x] HTML elements
+- [x] Class exercises
+- [x] **Birthday Invite** project
 
 ## Section 04: Multi-Page Websites
 

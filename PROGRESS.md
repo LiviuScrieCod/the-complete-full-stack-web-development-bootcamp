@@ -7,9 +7,9 @@
 
 ## Section 02: Introduction to HTML
 
-- [ ] HTML elements
-- [ ] Class exercises
-- [ ] **Movie Ranking** project
+- [x] HTML elements
+- [x] Class exercises
+- [x] **Movie Ranking** project
 
 ## Section 03: Intermediate HTML
 

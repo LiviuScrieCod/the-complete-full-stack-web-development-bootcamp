@@ -23,7 +23,7 @@
 - [x] HTML Boilerplate
 - [x] Class exercises
 - [x] **Portfolio website** project
-- [ ] ***CAPSTONE PROJECT - ONLINE RESUME***
+- [x] ***CAPSTONE PROJECT - ONLINE RESUME***
 
 ## Section 05: Introduction to CSS
 

@@ -34,9 +34,9 @@
 
 ## Section 06: CSS Properties
 
-- [ ] CSS Properties
-- [ ] Class exercises
-- [ ] **Motivational poster website** project
+- [x] CSS Properties
+- [x] Class exercises
+- [x] **Motivational poster website** project
 
 ## Section 07: Intermediate CSS
 

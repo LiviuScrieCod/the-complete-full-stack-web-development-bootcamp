@@ -1,20 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background: black;
+    background-color: black;
     color: white;
 }
 
-h1 {
-    font-family: "Libre Baskerville", serif;
+main {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+article {
     text-align: center;
+    font-family: "Libre Baskerville", serif;
 }
 
 img {
-    border: 5px solid white;
-    display: block;
-    margin: 0 auto;
+    border: 0.5rem solid white;
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: clamp(1.5rem, 1rem + 3vw, 2.5rem);
 }
 
 p {
-    text-align: center;
-    font-size: 30px;
+    font-size: clamp(1.2rem, 0.9rem + 1.5vw, 1.875rem);
 }

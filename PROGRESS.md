@@ -27,10 +27,10 @@
 
 ## Section 05: Introduction to CSS
 
-- [ ] Intro to CSS
-- [ ] CSS quiz
-- [ ] Class exercises
-- [ ] **Color vocab website** project
+- [x] Intro to CSS
+- [x] CSS quiz
+- [x] Class exercises
+- [x] **Color vocab website** project
 
 ## Section 06: CSS Properties
 

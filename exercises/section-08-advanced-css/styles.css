@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    margin-left: 1rem;
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+
+p {
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+    color: white;
+    margin: 0.5rem;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+#no2 p {
+    color: black;
+}
+
+.cat {
+    float: left;
+}
+
+.dog {
+    float: right;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+}

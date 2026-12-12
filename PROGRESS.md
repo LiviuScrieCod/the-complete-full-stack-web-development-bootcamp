@@ -40,16 +40,16 @@
 
 ## Section 07: Intermediate CSS
 
-- [ ] CSS Selectors
-- [ ] Class exercises
-- [ ] **CSS flag** project
+- [x] CSS Selectors
+- [x] Class exercises
+- [x] **CSS flag** project
 
 ## Section 08: Advanced CSS
 
-- [ ] CSS properties
-- [ ] Responsive websites
-- [ ] Class exercises
-- [ ] **Web design agency website** project
+- [x] CSS properties
+- [x] Responsive websites
+- [x] Class exercises
+- [x] **Web design agency website** project
 
 ## Section 09: Flexbox
 

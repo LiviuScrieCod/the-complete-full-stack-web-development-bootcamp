@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.5;
+    color: #111;
+    background-color: #faf9f6;
+}
+
+.main,
+footer {
+    max-width: 1100px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+}
+
+.main {
+    padding-top: 1.5rem;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 160px;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(2rem, 1.2rem + 4vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 2.5rem;
+    font-weight: 800;
+}
+
+h1 span {
+    display: inline-block;
+    font-family: "Homemade Apple", cursive;
+    font-weight: 400;
+    background: linear-gradient(mediumvioletred, coral);
+    color: seashell;
+    padding: 0.8rem 0.6rem 0;
+    border-radius: 4px;
+}
+
+.card {
+    margin-bottom: 2.5rem;
+}
+
+.tile-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.card-title {
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+    text-align: left;
+}
+
+footer {
+    text-align: center;
+    padding-block: 2rem;
+    font-style: italic;
+    color: midnightblue;
+}
+
+@media (min-width: 768px) {
+    .main {
+        display: flow-root;
+        margin-bottom: 3rem;
+    }
+
+    .logo {
+        max-width: 263px;
+        margin-bottom: 2.5rem;
+    }
+
+    h1 {
+        margin-bottom: 3rem;
+    }
+
+    .card {
+        width: 47%;
+        margin-bottom: 0;
+    }
+
+    .left {
+        float: left;
+    }
+
+    .right {
+        float: right;
+    }
+}
+
+@media (min-width: 1024px) {
+    .logo {
+        max-width: 200px;
+    }
+
+    .card {
+        display: flow-root;
+    }
+
+    .tile-image {
+        float: left;
+        width: 100%;
+        margin-right: 1.5rem;
+        margin-bottom: 2rem;
+        aspect-ratio: auto;
+    }
+}

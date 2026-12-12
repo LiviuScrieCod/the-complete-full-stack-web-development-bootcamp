@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: "Roboto", sans-serif;
+}
+
+main {
+    margin: 1rem;
+    padding: 0.5rem;
+}
+
+section {
+    max-width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.pricing-plan-card {
+    border: 1px solid coral;
+    border-radius: 5px;
+    box-shadow: 3px 2px 5px 1px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: khaki;
+    width: 250px;
+    height: 350px;
+}
+
+h1 {
+    font-weight: 900;
+    font-size: clamp(1.5rem, 1.5rem + 2vw, 2.5rem);
+}
+
+.pricing-plan-card ul {
+    list-style-type: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.lucide-check {
+    color: green;
+}
+
+.lucide-x {
+    color: firebrick;
+}
+
+
+button {
+    max-width: 10rem;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    background-color: coral;
+    color: #031901;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 3px 2px 5px 1px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+@media (min-width: 768px) {
+    media {
+        display: flex;
+        align-content: center;
+        min-height: 100vh;
+    }
+
+    section {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+}
+
+@media (min-width: 1201px) {
+    main {
+        min-height: 100vh;
+        display: flex;
+    }
+}

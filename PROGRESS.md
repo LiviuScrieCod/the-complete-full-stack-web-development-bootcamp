@@ -53,9 +53,9 @@
 
 ## Section 09: Flexbox
 
-- [ ] Flexbox 101
-- [ ] Class exercises
-- [ ] **Pricing table** project
+- [x] Flexbox 101
+- [x] Class exercises
+- [x] **Pricing table** project
 
 ## Section 10: Grid
 
